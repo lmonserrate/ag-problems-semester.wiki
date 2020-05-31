@@ -1,5 +1,9 @@
 Welcome to the ag-problems-semester wiki!
 
+## Description of methods used for data collection
+
+Each planting had a total area of 45 × 48 feet, while individual plots’ area was 6 × 10 feet. Plots had 1-foot separation strip on each side along the north-south axis, and 8-inch separation on each side of the east-west axis. Planting density was 900, 1500, and 60 seeds per plot for grain and dual purpose, fiber, and essential oil, respectively. Seeds were evenly hand-distributed along the 8 rows, which were separated by 8 inches. Height measurements and  sex identifications were taken once a week for 10 randomly selected individuals in the 3-feet section of the two middle rows leaving a 1-foot margin from the north edge of the plot. 
+
 ## Hemp Metadata and Field Notes
 
 Dates and season of each hemp trial conducted at TREC, Homestead, FL.
